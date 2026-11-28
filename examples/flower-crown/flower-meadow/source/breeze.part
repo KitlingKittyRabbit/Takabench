@@ -1,0 +1,26 @@
+<g id="the-visitor" stroke-linecap="round" stroke-linejoin="round">
+ <g transform="translate(252 524) rotate(-15)">
+  <!-- Rear plane of the far wing, and a single swallowtail in profile. -->
+  <path fill="#f1d9ce" stroke="#8f7890" stroke-width="1.55" d="M-1 1 C-1 -13 0 -29 7 -40 C10 -45 13 -48 14 -45 C16 -36 16 -29 15 -23 C21 -29 24 -25 23 -20 C20 -11 10 -2 2 3Z"/>
+  <path fill="#d7b8cf" d="M2 -3 Q4 -23 12 -37 Q7 -21 9 -12 L18 -19 Q14 -10 2 -3Z"/>
+  <path fill="url(#wing)" stroke="#736a87" stroke-width="1.85" d="M0 1 C-11 -10 -30 -22 -34 -39 C-36 -46 -32 -50 -28 -47 C-22 -45 -14 -37 -10 -31 C-7 -34 -4 -29 -3 -24 C0 -15 2 -7 1 1 C-8 5 -12 16 -19 19 C-18 15 -15 11 -16 10 C-19 10 -20 8 -20 6 C-22 6 -24 3 -23 0 C-23 -4 -26 -4 -26 -8 C-25 -12 -19 -10 -13 -7Z"/>
+  <path fill="#8980a3" d="M0 0 C-11 -8 -24 -22 -33 -38 Q-38 -50 -30 -48 C-31 -44 -30 -40 -26 -36 Q-29 -36 -28 -33 Q-24 -32 -22 -27 Q-25 -28 -23 -23 Q-18 -22 -16 -17 Q-18 -18 -17 -15 Q-7 -5 0 0Z M-2 2 C-9 5 -15 14 -19 18 L-16 10 Q-20 10 -21 6 Q-23 6 -23 1 Q-26 -2 -23 -4 Q-22 3 -18 3 Q-19 8 -15 7 Q-14 10 -11 7Z"/>
+  <g fill="none" stroke="#a89ab8" stroke-width=".85"><path d="M-1 -1 Q-18 -26 -30 -43 M-2 -1 Q-9 -15 -9 -28 M-8 -10 Q-21 -14 -27 -25 M-1 1 Q-13 -.5 -22 -6 M-1 1 Q-14 3 -17 9"/></g>
+  <g fill="#fff0cf"><ellipse cx="-29" cy="-39" rx="1.65" ry="2.45" transform="rotate(-28 -29 -39)"/><ellipse cx="-25" cy="-32.5" rx="1.3" ry="2" transform="rotate(-35 -25 -32.5)"/><ellipse cx="-21" cy="-26.6" rx="1.03" ry="1.6"/><circle cx="-18.5" cy="2.8" r="1.8"/><circle cx="-16" cy="6.6" r="1"/></g>
+  <path d="M-4 6 Q-3 2 .5 -3" stroke="#635b6a" stroke-width="2.4" fill="none"/><circle cx="1.7" cy="-4" r="1.8" fill="#645b69"/><path d="M2 -5 Q6 -11 9 -11 M2 -5 Q3 -12 6 -14 M-1 2 Q1 3 4 2" stroke="#796b7b" stroke-width=".9" fill="none"/>
+ </g>
+ <!-- Airborne petals echo the two sweeps of hair. -->
+ <g stroke-width="1.1" stroke-linejoin="round">
+  <path fill="url(#crown-white)" stroke="#c4a5b0" d="M186 562 C176 564 169 562 168 556 C168 552 173 551 177 553 C184 552 181 559 186 562Z"/>
+  <path fill="url(#crown-ivory)" stroke="#c9b69e" d="M291 451 Q279 450 277 442 Q284 440 289 445Z"/>
+  <path fill="url(#crown-orchid)" stroke="#bf97ad" d="M780 226 C789 222 792 213 804 214 Q812 213 809 219 Q802 227 780 226Z"/><path fill="none" stroke="#fff7ed" d="M785 225 Q799 218 805 217"/>
+  <path fill="url(#crown-white)" stroke="#c8a8af" d="M852 188 C856 180 858 175 865 174 Q869 173 867 178 C870 181 864 186 852 188Z"/>
+  <path fill="url(#crown-lilac)" stroke="#bba3bf" d="M812 364 C820 364 826 358 826 352 C819 352 814 355 812 364Z"/>
+  <path fill="url(#crown-ivory)" stroke="#c9b39d" d="M910 327 Q922 318 924 326 Q919 331 910 327Z"/>
+  <path fill="url(#crown-orchid)" stroke="#bda3b6" d="M908 552 Q915 544 929 547 Q925 555 917 555 Q920 553 908 552Z"/>
+  <path fill="url(#crown-white)" stroke="#c0a9b1" d="M837 801 C842 793 852 790 857 794 Q861 798 855 800 Q850 808 845 805Z"/>
+  <path fill="url(#crown-ivory)" stroke="#c9b69e" d="M745 917 Q747 910 756 906 C759 912 755 916 745 917Z"/>
+  <path fill="url(#crown-lilac)" stroke="#b8a4bd" d="M292 808 Q281 806 277 813 Q285 817 292 808Z"/>
+ </g>
+ <g fill="#fff7d9" opacity=".88"><path d="M205 490 q2 6 6 6 q-5 1 -7 7 q0 -6 -4 -7 q4 0 5 -6Z M284 493 q1 3 4 4 q-3 1 -4 5 q0 -3.5 -3.5 -4.7 q3 -.8 3.5 -4.3Z"/><circle cx="213" cy="480" r="1.5"/><circle cx="278" cy="503" r="1.5"/></g>
+</g>

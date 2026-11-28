@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960" version="1.1">
+  <title>五官 · 酒红闭眼与淡彩腮红</title>
+  <desc>原坐标独立透明层。两只闭眼和倾斜四边形高光为不同的贝塞尔路径，眉、鼻、嘴保留不对称；多层径向色晕及细斜暗纹收在真皮肤范围内。</desc>
+  <defs>
+    <filter id="cf-safe-soft" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.48"/>
+    </filter>
+    <clipPath id="cf-safe-L" clipPathUnits="userSpaceOnUse">
+      <path d="M 321.8 583.1 C 325.8 583.5 331.6 583.3 336.4 580.3 C 337.5 577.3 338.0 573.8 339.5 571.8 C 358 558 387 548.5 407.5 545.9 C 427 544.9 454 546.5 472 550 C 479 568 484 587 479 606 C 468 634 453 670 431 686 C 399 692 363 687 344 679.5 C 339 675 334.3 669.5 332 663.1 C 331.2 661.8 330.8 660.7 330.5 659.7 C 333.2 660.7 336.7 661.1 339.7 660.7 C 336.2 654.6 333 647.6 330.9 640.9 C 328.7 633.6 325.5 625.4 323.3 617.1 C 321.9 612.7 320.3 608.2 319.8 604.2 C 321.6 604.8 323.9 605.3 325.5 605.4 C 324.1 600.5 322.2 594.8 321.8 590.3 Z"/>
+    </clipPath>
+    <mask id="cf-guard-L" maskUnits="userSpaceOnUse" x="290" y="525" width="540" height="230">
+      <path d="M 321.8 583.1 C 325.8 583.5 331.6 583.3 336.4 580.3 C 337.5 577.3 338.0 573.8 339.5 571.8 C 358 558 387 548.5 407.5 545.9 C 427 544.9 454 546.5 472 550 C 479 568 484 587 479 606 C 468 634 453 670 431 686 C 399 692 363 687 344 679.5 C 339 675 334.3 669.5 332 663.1 C 331.2 661.8 330.8 660.7 330.5 659.7 C 333.2 660.7 336.7 661.1 339.7 660.7 C 336.2 654.6 333 647.6 330.9 640.9 C 328.7 633.6 325.5 625.4 323.3 617.1 C 321.9 612.7 320.3 608.2 319.8 604.2 C 321.6 604.8 323.9 605.3 325.5 605.4 C 324.1 600.5 322.2 594.8 321.8 590.3 Z" fill="#fff" stroke="#000" stroke-width="2.2" stroke-linejoin="round" filter="url(#cf-safe-soft)"/>
+    </mask>
+    <clipPath id="cf-safe-R" clipPathUnits="userSpaceOnUse">
+      <path d="M 611 617 C 614.5 602 623 585.2 637 581.5 C 658 577.8 684 576.8 704 578.5 C 716 583.4 727 596.9 738 605 C 747.8 612.2 762 615.7 771.6 611.8 C 781.6 607.8 790.9 601.5 802.4 598.9 L 808.3 600.2 C 807.3 613.8 802.1 629.3 798.1 639.9 C 794.5 650.7 788.8 662.4 785.5 671.9 L 782.7 678.4 C 778.6 687.4 766.2 695.1 757.1 701.8 C 752.5 705 747.4 707.1 742.7 709.4 L 734.1 712.4 C 737.3 716 742.3 718.1 748.4 719.7 C 740 729.3 719.4 738.1 693 738.3 L 607 732.4 C 600 694 601.2 647 611 617 Z"/>
+    </clipPath>
+    <mask id="cf-guard-R" maskUnits="userSpaceOnUse" x="290" y="525" width="540" height="230">
+      <path d="M 611 617 C 614.5 602 623 585.2 637 581.5 C 658 577.8 684 576.8 704 578.5 C 716 583.4 727 596.9 738 605 C 747.8 612.2 762 615.7 771.6 611.8 C 781.6 607.8 790.9 601.5 802.4 598.9 L 808.3 600.2 C 807.3 613.8 802.1 629.3 798.1 639.9 C 794.5 650.7 788.8 662.4 785.5 671.9 L 782.7 678.4 C 778.6 687.4 766.2 695.1 757.1 701.8 C 752.5 705 747.4 707.1 742.7 709.4 L 734.1 712.4 C 737.3 716 742.3 718.1 748.4 719.7 C 740 729.3 719.4 738.1 693 738.3 L 607 732.4 C 600 694 601.2 647 611 617 Z" fill="#fff" stroke="#000" stroke-width="2.2" stroke-linejoin="round" filter="url(#cf-safe-soft)"/>
+    </mask>
+    <radialGradient id="cf-pigment-L-1" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#ed7b5c" stop-opacity="0.09315"/>
+      <stop offset="7.5%" stop-color="#ed7b5c" stop-opacity="0.09314"/>
+      <stop offset="15%" stop-color="#ed7b5c" stop-opacity="0.09295"/>
+      <stop offset="24%" stop-color="#ed7b5c" stop-opacity="0.09170"/>
+      <stop offset="33%" stop-color="#ed7b5c" stop-opacity="0.08774"/>
+      <stop offset="42.5%" stop-color="#ed7b5c" stop-opacity="0.07834"/>
+      <stop offset="52%" stop-color="#ed7b5c" stop-opacity="0.06218"/>
+      <stop offset="62.5%" stop-color="#ed7b5c" stop-opacity="0.03883"/>
+      <stop offset="73%" stop-color="#ed7b5c" stop-opacity="0.01736"/>
+      <stop offset="84%" stop-color="#ed7b5c" stop-opacity="0.00450"/>
+      <stop offset="92.5%" stop-color="#ed7b5c" stop-opacity="0.00099"/>
+      <stop offset="100%" stop-color="#ed7b5c" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-2" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#f5753d" stop-opacity="0.05704"/>
+      <stop offset="7.5%" stop-color="#f5753d" stop-opacity="0.05703"/>
+      <stop offset="15%" stop-color="#f5753d" stop-opacity="0.05692"/>
+      <stop offset="24%" stop-color="#f5753d" stop-opacity="0.05615"/>
+      <stop offset="33%" stop-color="#f5753d" stop-opacity="0.05373"/>
+      <stop offset="42.5%" stop-color="#f5753d" stop-opacity="0.04797"/>
+      <stop offset="52%" stop-color="#f5753d" stop-opacity="0.03808"/>
+      <stop offset="62.5%" stop-color="#f5753d" stop-opacity="0.02378"/>
+      <stop offset="73%" stop-color="#f5753d" stop-opacity="0.01063"/>
+      <stop offset="84%" stop-color="#f5753d" stop-opacity="0.00276"/>
+      <stop offset="92.5%" stop-color="#f5753d" stop-opacity="0.00061"/>
+      <stop offset="100%" stop-color="#f5753d" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-3" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#f97944" stop-opacity="0.10763"/>
+      <stop offset="7.5%" stop-color="#f97944" stop-opacity="0.10710"/>
+      <stop offset="15%" stop-color="#f97944" stop-opacity="0.10410"/>
+      <stop offset="24%" stop-color="#f97944" stop-opacity="0.09526"/>
+      <stop offset="33%" stop-color="#f97944" stop-opacity="0.08019"/>
+      <stop offset="42.5%" stop-color="#f97944" stop-opacity="0.05953"/>
+      <stop offset="52%" stop-color="#f97944" stop-opacity="0.03827"/>
+      <stop offset="62.5%" stop-color="#f97944" stop-opacity="0.01929"/>
+      <stop offset="73%" stop-color="#f97944" stop-opacity="0.00768"/>
+      <stop offset="84%" stop-color="#f97944" stop-opacity="0.00220"/>
+      <stop offset="92.5%" stop-color="#f97944" stop-opacity="0.00067"/>
+      <stop offset="100%" stop-color="#f97944" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-4" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#e2622b" stop-opacity="0.11538"/>
+      <stop offset="7.5%" stop-color="#e2622b" stop-opacity="0.11059"/>
+      <stop offset="15%" stop-color="#e2622b" stop-opacity="0.09816"/>
+      <stop offset="24%" stop-color="#e2622b" stop-opacity="0.07730"/>
+      <stop offset="33%" stop-color="#e2622b" stop-opacity="0.05501"/>
+      <stop offset="42.5%" stop-color="#e2622b" stop-opacity="0.03450"/>
+      <stop offset="52%" stop-color="#e2622b" stop-opacity="0.01941"/>
+      <stop offset="62.5%" stop-color="#e2622b" stop-opacity="0.00908"/>
+      <stop offset="73%" stop-color="#e2622b" stop-opacity="0.00373"/>
+      <stop offset="84%" stop-color="#e2622b" stop-opacity="0.00128"/>
+      <stop offset="92.5%" stop-color="#e2622b" stop-opacity="0.00051"/>
+      <stop offset="100%" stop-color="#e2622b" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-5" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#a96039" stop-opacity="0.09781"/>
+      <stop offset="7.5%" stop-color="#a96039" stop-opacity="0.09506"/>
+      <stop offset="15%" stop-color="#a96039" stop-opacity="0.08667"/>
+      <stop offset="24%" stop-color="#a96039" stop-opacity="0.07089"/>
+      <stop offset="33%" stop-color="#a96039" stop-opacity="0.05235"/>
+      <stop offset="42.5%" stop-color="#a96039" stop-opacity="0.03392"/>
+      <stop offset="52%" stop-color="#a96039" stop-opacity="0.01950"/>
+      <stop offset="62.5%" stop-color="#a96039" stop-opacity="0.00918"/>
+      <stop offset="73%" stop-color="#a96039" stop-opacity="0.00372"/>
+      <stop offset="84%" stop-color="#a96039" stop-opacity="0.00122"/>
+      <stop offset="92.5%" stop-color="#a96039" stop-opacity="0.00046"/>
+      <stop offset="100%" stop-color="#a96039" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-6" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#c6652d" stop-opacity="0.06137"/>
+      <stop offset="7.5%" stop-color="#c6652d" stop-opacity="0.06116"/>
+      <stop offset="15%" stop-color="#c6652d" stop-opacity="0.05981"/>
+      <stop offset="24%" stop-color="#c6652d" stop-opacity="0.05549"/>
+      <stop offset="33%" stop-color="#c6652d" stop-opacity="0.04763"/>
+      <stop offset="42.5%" stop-color="#c6652d" stop-opacity="0.03621"/>
+      <stop offset="52%" stop-color="#c6652d" stop-opacity="0.02381"/>
+      <stop offset="62.5%" stop-color="#c6652d" stop-opacity="0.01223"/>
+      <stop offset="73%" stop-color="#c6652d" stop-opacity="0.00489"/>
+      <stop offset="84%" stop-color="#c6652d" stop-opacity="0.00137"/>
+      <stop offset="92.5%" stop-color="#c6652d" stop-opacity="0.00040"/>
+      <stop offset="100%" stop-color="#c6652d" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-7" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#d17100" stop-opacity="0.03991"/>
+      <stop offset="7.5%" stop-color="#d17100" stop-opacity="0.03988"/>
+      <stop offset="15%" stop-color="#d17100" stop-opacity="0.03957"/>
+      <stop offset="24%" stop-color="#d17100" stop-opacity="0.03821"/>
+      <stop offset="33%" stop-color="#d17100" stop-opacity="0.03498"/>
+      <stop offset="42.5%" stop-color="#d17100" stop-opacity="0.02902"/>
+      <stop offset="52%" stop-color="#d17100" stop-opacity="0.02096"/>
+      <stop offset="62.5%" stop-color="#d17100" stop-opacity="0.01174"/>
+      <stop offset="73%" stop-color="#d17100" stop-opacity="0.00487"/>
+      <stop offset="84%" stop-color="#d17100" stop-opacity="0.00129"/>
+      <stop offset="92.5%" stop-color="#d17100" stop-opacity="0.00033"/>
+      <stop offset="100%" stop-color="#d17100" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-L-8" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#f57a4a" stop-opacity="0.06763"/>
+      <stop offset="7.5%" stop-color="#f57a4a" stop-opacity="0.05947"/>
+      <stop offset="15%" stop-color="#f57a4a" stop-opacity="0.04698"/>
+      <stop offset="24%" stop-color="#f57a4a" stop-opacity="0.03233"/>
+      <stop offset="33%" stop-color="#f57a4a" stop-opacity="0.02055"/>
+      <stop offset="42.5%" stop-color="#f57a4a" stop-opacity="0.01185"/>
+      <stop offset="52%" stop-color="#f57a4a" stop-opacity="0.00639"/>
+      <stop offset="62.5%" stop-color="#f57a4a" stop-opacity="0.00302"/>
+      <stop offset="73%" stop-color="#f57a4a" stop-opacity="0.00133"/>
+      <stop offset="84%" stop-color="#f57a4a" stop-opacity="0.00053"/>
+      <stop offset="92.5%" stop-color="#f57a4a" stop-opacity="0.00025"/>
+      <stop offset="100%" stop-color="#f57a4a" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-1" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#fa7934" stop-opacity="0.09336"/>
+      <stop offset="7.5%" stop-color="#fa7934" stop-opacity="0.09335"/>
+      <stop offset="15%" stop-color="#fa7934" stop-opacity="0.09316"/>
+      <stop offset="24%" stop-color="#fa7934" stop-opacity="0.09190"/>
+      <stop offset="33%" stop-color="#fa7934" stop-opacity="0.08794"/>
+      <stop offset="42.5%" stop-color="#fa7934" stop-opacity="0.07851"/>
+      <stop offset="52%" stop-color="#fa7934" stop-opacity="0.06232"/>
+      <stop offset="62.5%" stop-color="#fa7934" stop-opacity="0.03892"/>
+      <stop offset="73%" stop-color="#fa7934" stop-opacity="0.01740"/>
+      <stop offset="84%" stop-color="#fa7934" stop-opacity="0.00451"/>
+      <stop offset="92.5%" stop-color="#fa7934" stop-opacity="0.00100"/>
+      <stop offset="100%" stop-color="#fa7934" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-2" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#ff7763" stop-opacity="0.09441"/>
+      <stop offset="7.5%" stop-color="#ff7763" stop-opacity="0.09309"/>
+      <stop offset="15%" stop-color="#ff7763" stop-opacity="0.08785"/>
+      <stop offset="24%" stop-color="#ff7763" stop-opacity="0.07592"/>
+      <stop offset="33%" stop-color="#ff7763" stop-opacity="0.05950"/>
+      <stop offset="42.5%" stop-color="#ff7763" stop-opacity="0.04083"/>
+      <stop offset="52%" stop-color="#ff7763" stop-opacity="0.02451"/>
+      <stop offset="62.5%" stop-color="#ff7763" stop-opacity="0.01179"/>
+      <stop offset="73%" stop-color="#ff7763" stop-opacity="0.00470"/>
+      <stop offset="84%" stop-color="#ff7763" stop-opacity="0.00145"/>
+      <stop offset="92.5%" stop-color="#ff7763" stop-opacity="0.00050"/>
+      <stop offset="100%" stop-color="#ff7763" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-3" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#de784b" stop-opacity="0.05659"/>
+      <stop offset="7.5%" stop-color="#de784b" stop-opacity="0.05658"/>
+      <stop offset="15%" stop-color="#de784b" stop-opacity="0.05647"/>
+      <stop offset="24%" stop-color="#de784b" stop-opacity="0.05571"/>
+      <stop offset="33%" stop-color="#de784b" stop-opacity="0.05330"/>
+      <stop offset="42.5%" stop-color="#de784b" stop-opacity="0.04759"/>
+      <stop offset="52%" stop-color="#de784b" stop-opacity="0.03778"/>
+      <stop offset="62.5%" stop-color="#de784b" stop-opacity="0.02359"/>
+      <stop offset="73%" stop-color="#de784b" stop-opacity="0.01055"/>
+      <stop offset="84%" stop-color="#de784b" stop-opacity="0.00274"/>
+      <stop offset="92.5%" stop-color="#de784b" stop-opacity="0.00060"/>
+      <stop offset="100%" stop-color="#de784b" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-4" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#b26554" stop-opacity="0.06120"/>
+      <stop offset="7.5%" stop-color="#b26554" stop-opacity="0.06101"/>
+      <stop offset="15%" stop-color="#b26554" stop-opacity="0.05975"/>
+      <stop offset="24%" stop-color="#b26554" stop-opacity="0.05564"/>
+      <stop offset="33%" stop-color="#b26554" stop-opacity="0.04801"/>
+      <stop offset="42.5%" stop-color="#b26554" stop-opacity="0.03673"/>
+      <stop offset="52%" stop-color="#b26554" stop-opacity="0.02431"/>
+      <stop offset="62.5%" stop-color="#b26554" stop-opacity="0.01255"/>
+      <stop offset="73%" stop-color="#b26554" stop-opacity="0.00502"/>
+      <stop offset="84%" stop-color="#b26554" stop-opacity="0.00140"/>
+      <stop offset="92.5%" stop-color="#b26554" stop-opacity="0.00041"/>
+      <stop offset="100%" stop-color="#b26554" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-5" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#c9624d" stop-opacity="0.06031"/>
+      <stop offset="7.5%" stop-color="#c9624d" stop-opacity="0.05995"/>
+      <stop offset="15%" stop-color="#c9624d" stop-opacity="0.05804"/>
+      <stop offset="24%" stop-color="#c9624d" stop-opacity="0.05266"/>
+      <stop offset="33%" stop-color="#c9624d" stop-opacity="0.04382"/>
+      <stop offset="42.5%" stop-color="#c9624d" stop-opacity="0.03210"/>
+      <stop offset="52%" stop-color="#c9624d" stop-opacity="0.02038"/>
+      <stop offset="62.5%" stop-color="#c9624d" stop-opacity="0.01018"/>
+      <stop offset="73%" stop-color="#c9624d" stop-opacity="0.00404"/>
+      <stop offset="84%" stop-color="#c9624d" stop-opacity="0.00117"/>
+      <stop offset="92.5%" stop-color="#c9624d" stop-opacity="0.00036"/>
+      <stop offset="100%" stop-color="#c9624d" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-6" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#e5743c" stop-opacity="0.11535"/>
+      <stop offset="7.5%" stop-color="#e5743c" stop-opacity="0.10433"/>
+      <stop offset="15%" stop-color="#e5743c" stop-opacity="0.08511"/>
+      <stop offset="24%" stop-color="#e5743c" stop-opacity="0.06057"/>
+      <stop offset="33%" stop-color="#e5743c" stop-opacity="0.03950"/>
+      <stop offset="42.5%" stop-color="#e5743c" stop-opacity="0.02316"/>
+      <stop offset="52%" stop-color="#e5743c" stop-opacity="0.01258"/>
+      <stop offset="62.5%" stop-color="#e5743c" stop-opacity="0.00590"/>
+      <stop offset="73%" stop-color="#e5743c" stop-opacity="0.00255"/>
+      <stop offset="84%" stop-color="#e5743c" stop-opacity="0.00098"/>
+      <stop offset="92.5%" stop-color="#e5743c" stop-opacity="0.00044"/>
+      <stop offset="100%" stop-color="#e5743c" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-7" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#ed792d" stop-opacity="0.09057"/>
+      <stop offset="7.5%" stop-color="#ed792d" stop-opacity="0.08449"/>
+      <stop offset="15%" stop-color="#ed792d" stop-opacity="0.07180"/>
+      <stop offset="24%" stop-color="#ed792d" stop-opacity="0.05352"/>
+      <stop offset="33%" stop-color="#ed792d" stop-opacity="0.03626"/>
+      <stop offset="42.5%" stop-color="#ed792d" stop-opacity="0.02185"/>
+      <stop offset="52%" stop-color="#ed792d" stop-opacity="0.01202"/>
+      <stop offset="62.5%" stop-color="#ed792d" stop-opacity="0.00561"/>
+      <stop offset="73%" stop-color="#ed792d" stop-opacity="0.00237"/>
+      <stop offset="84%" stop-color="#ed792d" stop-opacity="0.00086"/>
+      <stop offset="92.5%" stop-color="#ed792d" stop-opacity="0.00037"/>
+      <stop offset="100%" stop-color="#ed792d" stop-opacity="0.00000"/>
+    </radialGradient>
+    <radialGradient id="cf-pigment-R-8" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#ed6b29" stop-opacity="0.06013"/>
+      <stop offset="7.5%" stop-color="#ed6b29" stop-opacity="0.05866"/>
+      <stop offset="15%" stop-color="#ed6b29" stop-opacity="0.05393"/>
+      <stop offset="24%" stop-color="#ed6b29" stop-opacity="0.04466"/>
+      <stop offset="33%" stop-color="#ed6b29" stop-opacity="0.03340"/>
+      <stop offset="42.5%" stop-color="#ed6b29" stop-opacity="0.02190"/>
+      <stop offset="52%" stop-color="#ed6b29" stop-opacity="0.01269"/>
+      <stop offset="62.5%" stop-color="#ed6b29" stop-opacity="0.00600"/>
+      <stop offset="73%" stop-color="#ed6b29" stop-opacity="0.00242"/>
+      <stop offset="84%" stop-color="#ed6b29" stop-opacity="0.00078"/>
+      <stop offset="92.5%" stop-color="#ed6b29" stop-opacity="0.00029"/>
+      <stop offset="100%" stop-color="#ed6b29" stop-opacity="0.00000"/>
+    </radialGradient>
+    <filter id="cf-left-eye-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.82"/>
+    </filter>
+    <filter id="cf-left-eye-bleed" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.05"/>
+    </filter>
+    <linearGradient id="cf-left-eye-ink" gradientUnits="userSpaceOnUse" x1="327" x2="454.72" y1="589" y2="576.23">
+      <stop offset="0%" stop-color="#550602"/>
+      <stop offset="7.75%" stop-color="#630402"/>
+      <stop offset="16.28%" stop-color="#540202"/>
+      <stop offset="24.81%" stop-color="#400103"/>
+      <stop offset="31.78%" stop-color="#360102"/>
+      <stop offset="37.98%" stop-color="#1c0608"/>
+      <stop offset="45.74%" stop-color="#160506"/>
+      <stop offset="52.71%" stop-color="#190405"/>
+      <stop offset="59.69%" stop-color="#340305"/>
+      <stop offset="65.89%" stop-color="#3f0204"/>
+      <stop offset="75.19%" stop-color="#3f0204"/>
+      <stop offset="84.5%" stop-color="#460204"/>
+      <stop offset="93.02%" stop-color="#480305"/>
+      <stop offset="100%" stop-color="#4b070a"/>
+    </linearGradient>
+    <clipPath id="cf-left-eye-silhouette" clipPathUnits="userSpaceOnUse">
+      <path d="M 332.75 616.36 C 334.11 617.76 362.82 608.02 366.97 607.35 C 381.04 605.09 393.68 602.18 408.59 600.74 C 412.57 600.35 452.53 595.72 453.1 595.45 C 454.37 595.16 454.93 594.71 455.12 593.38 C 455.13 593.37 455.77 577.14 455.77 577.13 C 455.51 575.34 453.49 574.77 452.05 574.46 C 442.29 571.35 421.67 572.74 410.93 573.04 C 392.5 573.57 370.79 575.29 352.99 579.58 C 348.98 580.54 331.66 586.25 329.36 588.85 C 327.82 589.81 327.55 590.52 327.96 592.32 C 328.29 596.23 334.51 604.8 334.7 608.68 C 335.14 611.12 330.68 614.45 332.75 616.36 Z"/>
+    </clipPath>
+    <filter id="cf-left-eye-rim" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+    <filter id="cf-right-eye-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.91"/>
+    </filter>
+    <filter id="cf-right-eye-bleed" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.15"/>
+    </filter>
+    <linearGradient id="cf-right-eye-ink" gradientUnits="userSpaceOnUse" x1="643" x2="778.82" y1="633" y2="664.24">
+      <stop offset="0%" stop-color="#5d060a"/>
+      <stop offset="9.09%" stop-color="#5d0103"/>
+      <stop offset="15.38%" stop-color="#570201"/>
+      <stop offset="23.08%" stop-color="#460102"/>
+      <stop offset="32.17%" stop-color="#410201"/>
+      <stop offset="37.76%" stop-color="#350605"/>
+      <stop offset="42.66%" stop-color="#190406"/>
+      <stop offset="49.65%" stop-color="#160203"/>
+      <stop offset="55.94%" stop-color="#180304"/>
+      <stop offset="62.24%" stop-color="#270100"/>
+      <stop offset="68.53%" stop-color="#360002"/>
+      <stop offset="75.52%" stop-color="#4e0004"/>
+      <stop offset="83.92%" stop-color="#650000"/>
+      <stop offset="90.21%" stop-color="#640604"/>
+      <stop offset="100%" stop-color="#520f10"/>
+    </linearGradient>
+    <clipPath id="cf-right-eye-silhouette" clipPathUnits="userSpaceOnUse">
+      <path d="M 766.43 674.69 C 768.88 674.19 768.84 670.26 770.06 668.55 C 771.58 666.48 773.57 667.08 775.4 665.22 C 775.87 664.82 786.08 652.33 786.09 652.32 C 787.09 650.66 785.66 649.23 784.32 648.36 C 779.83 645.08 775.46 645.85 771.89 643.3 C 766.19 639.89 759.43 636.47 753.08 633.85 C 739.05 628.06 723.74 622.91 709.18 618.44 C 696.11 614.44 684 612.5 671.01 609.3 C 667.27 608.38 648.84 605.07 646.11 607.22 C 645.33 607.5 644.74 608.03 645.25 608.89 C 646.61 611.95 647.16 610.86 647.09 615.03 C 647.07 616.51 647.07 619.18 645.82 620.08 C 644.07 621.24 644.19 621.27 643.32 623.21 C 642.6 624.85 643.3 625.5 644.57 626.42 C 648.79 630.63 668.26 632.38 674.89 635.55 C 680.32 638.15 697.08 644.3 702.43 645.24 C 707.62 646.14 728.17 655.11 733.23 657.98 C 740.51 662.11 750.26 665.83 756.72 670.13 C 758.69 671.59 763.99 675.26 766.43 674.69 Z"/>
+    </clipPath>
+    <filter id="cf-right-eye-rim" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+    <filter id="cf-left-brow-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.13"/>
+    </filter>
+    <filter id="cf-left-brow-bleed" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.85"/>
+    </filter>
+    <linearGradient id="cf-left-brow-ink" gradientUnits="userSpaceOnUse" x1="411" x2="455" y1="558" y2="558">
+      <stop offset="0%" stop-color="#ebe4d8"/>
+      <stop offset="20.45%" stop-color="#b8ad9d"/>
+      <stop offset="43.18%" stop-color="#a49484"/>
+      <stop offset="63.64%" stop-color="#998576"/>
+      <stop offset="79.55%" stop-color="#9d8d7c"/>
+      <stop offset="100%" stop-color="#b0a494"/>
+    </linearGradient>
+    <filter id="cf-right-brow-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.97"/>
+    </filter>
+    <filter id="cf-right-brow-bleed" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.35"/>
+    </filter>
+    <linearGradient id="cf-right-brow-ink" gradientUnits="userSpaceOnUse" x1="649" x2="695" y1="596" y2="596">
+      <stop offset="0%" stop-color="#bdb2a6"/>
+      <stop offset="19.57%" stop-color="#988a7f"/>
+      <stop offset="36.96%" stop-color="#897b70"/>
+      <stop offset="54.35%" stop-color="#8f8075"/>
+      <stop offset="76.09%" stop-color="#9a8f82"/>
+      <stop offset="100%" stop-color="#ada297"/>
+    </linearGradient>
+    <filter id="cf-nose-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.89"/>
+    </filter>
+    <filter id="cf-nose-bleed" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.34"/>
+    </filter>
+    <linearGradient id="cf-nose-ink" gradientUnits="userSpaceOnUse" x1="520" x2="525.5" y1="623" y2="623">
+      <stop offset="0%" stop-color="#a6a69f"/>
+      <stop offset="100%" stop-color="#97968f"/>
+    </linearGradient>
+    <filter id="cf-mouth-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.88"/>
+    </filter>
+    <filter id="cf-mouth-bleed" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.9"/>
+    </filter>
+    <linearGradient id="cf-mouth-ink" gradientUnits="userSpaceOnUse" x1="502" x2="563" y1="671" y2="671">
+      <stop offset="0%" stop-color="#8b7f76"/>
+      <stop offset="9.84%" stop-color="#796d68"/>
+      <stop offset="16.39%" stop-color="#81716e"/>
+      <stop offset="27.87%" stop-color="#a5918b"/>
+      <stop offset="40.98%" stop-color="#907c76"/>
+      <stop offset="49.18%" stop-color="#9f8c82"/>
+      <stop offset="60.66%" stop-color="#a4948c"/>
+      <stop offset="73.77%" stop-color="#94827f"/>
+      <stop offset="86.89%" stop-color="#7e6e6b"/>
+      <stop offset="100%" stop-color="#897778"/>
+    </linearGradient>
+    <filter id="cf-left-glint-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.83"/>
+    </filter>
+    <linearGradient id="cf-left-glint-ink" gradientUnits="userSpaceOnUse" x1="377" x2="398.5" y1="589" y2="589">
+      <stop offset="0%" stop-color="#f2e8eb"/>
+      <stop offset="23.26%" stop-color="#faf1f3"/>
+      <stop offset="60.47%" stop-color="#faf2f4"/>
+      <stop offset="100%" stop-color="#eadfe1"/>
+    </linearGradient>
+    <filter id="cf-right-glint-soft" x="-140%" y="-140%" width="380%" height="380%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.89"/>
+    </filter>
+    <linearGradient id="cf-right-glint-ink" gradientUnits="userSpaceOnUse" x1="701" x2="728" y1="635" y2="635">
+      <stop offset="0%" stop-color="#ebe0dc"/>
+      <stop offset="18.52%" stop-color="#efe0e0"/>
+      <stop offset="55.56%" stop-color="#f8ebf0"/>
+      <stop offset="85.19%" stop-color="#f4e5ed"/>
+      <stop offset="100%" stop-color="#eadee3"/>
+    </linearGradient>
+  </defs>
+  <g id="cf-cheek-L" clip-path="url(#cf-safe-L)" mask="url(#cf-guard-L)">
+    <title>画面左：水彩腮红、细斜纸纹</title>
+    <circle id="cf-L-glaze-1" cx="0" cy="0" r="1" transform="translate(388.04 638.02) rotate(-21.59) scale(62.1 38.98)" fill="url(#cf-pigment-L-1)"/>
+    <circle id="cf-L-glaze-2" cx="0" cy="0" r="1" transform="translate(370.86 647.62) rotate(-27.56) scale(38.96 23.64)" fill="url(#cf-pigment-L-2)"/>
+    <circle id="cf-L-glaze-3" cx="0" cy="0" r="1" transform="translate(357.81 616.87) rotate(7.83) scale(50.45 43.89)" fill="url(#cf-pigment-L-3)"/>
+    <circle id="cf-L-hatching-1" cx="0" cy="0" r="1" transform="translate(358.73 639.41) rotate(21.71) scale(12.03 33.07)" fill="url(#cf-pigment-L-4)"/>
+    <circle id="cf-L-hatching-2" cx="0" cy="0" r="1" transform="translate(370.33 643.1) rotate(28.72) scale(9.74 38.03)" fill="url(#cf-pigment-L-5)"/>
+    <circle id="cf-L-hatching-3" cx="0" cy="0" r="1" transform="translate(386.05 639.17) rotate(25.3) scale(9.83 27.18)" fill="url(#cf-pigment-L-6)"/>
+    <circle id="cf-L-hatching-4" cx="0" cy="0" r="1" transform="translate(399.26 635.19) rotate(40) scale(10.03 17.18)" fill="url(#cf-pigment-L-7)"/>
+    <circle id="cf-L-hatching-5" cx="0" cy="0" r="1" transform="translate(348.28 643.12) rotate(4.83) scale(20.01 64.22)" fill="url(#cf-pigment-L-8)"/>
+  </g>
+  <g id="cf-cheek-R" clip-path="url(#cf-safe-R)" mask="url(#cf-guard-R)">
+    <title>画面右：水彩腮红、细斜纸纹</title>
+    <circle id="cf-R-glaze-1" cx="0" cy="0" r="1" transform="translate(683.66 682.9) rotate(-35) scale(46.58 56.67)" fill="url(#cf-pigment-R-1)"/>
+    <circle id="cf-R-glaze-2" cx="0" cy="0" r="1" transform="translate(710.12 678.73) rotate(24.23) scale(74.59 58.47)" fill="url(#cf-pigment-R-2)"/>
+    <circle id="cf-R-glaze-3" cx="0" cy="0" r="1" transform="translate(653.79 670.65) rotate(-1.5) scale(27.32 43.63)" fill="url(#cf-pigment-R-3)"/>
+    <circle id="cf-R-hatching-1" cx="0" cy="0" r="1" transform="translate(689.4 685.4) rotate(36.19) scale(11.03 29.98)" fill="url(#cf-pigment-R-4)"/>
+    <circle id="cf-R-hatching-2" cx="0" cy="0" r="1" transform="translate(708.76 685.05) rotate(28.05) scale(9.78 30.03)" fill="url(#cf-pigment-R-5)"/>
+    <circle id="cf-R-hatching-3" cx="0" cy="0" r="1" transform="translate(721.46 689.23) rotate(19.49) scale(25.88 64.88)" fill="url(#cf-pigment-R-6)"/>
+    <circle id="cf-R-hatching-4" cx="0" cy="0" r="1" transform="translate(737.82 686.12) rotate(25.1) scale(22.74 40.03)" fill="url(#cf-pigment-R-7)"/>
+    <circle id="cf-R-hatching-5" cx="0" cy="0" r="1" transform="translate(676.04 679.63) rotate(14.33) scale(15.13 30.3)" fill="url(#cf-pigment-R-8)"/>
+  </g>
+  <g id="cf-left-eye">
+    <title>画面左闭眼：酒红色带</title>
+    <path d="M 332.75 616.36 C 334.11 617.76 362.82 608.02 366.97 607.35 C 381.04 605.09 393.68 602.18 408.59 600.74 C 412.57 600.35 452.53 595.72 453.1 595.45 C 454.37 595.16 454.93 594.71 455.12 593.38 C 455.13 593.37 455.77 577.14 455.77 577.13 C 455.51 575.34 453.49 574.77 452.05 574.46 C 442.29 571.35 421.67 572.74 410.93 573.04 C 392.5 573.57 370.79 575.29 352.99 579.58 C 348.98 580.54 331.66 586.25 329.36 588.85 C 327.82 589.81 327.55 590.52 327.96 592.32 C 328.29 596.23 334.51 604.8 334.7 608.68 C 335.14 611.12 330.68 614.45 332.75 616.36 Z" fill="#7e3838" stroke="#7e3838" stroke-width="1.5" stroke-linejoin="round" opacity="0.26" filter="url(#cf-left-eye-bleed)"/>
+    <g filter="url(#cf-left-eye-soft)">
+      <g clip-path="url(#cf-left-eye-silhouette)">
+        <rect x="323" y="566" width="144" height="56" fill="url(#cf-left-eye-ink)"/>
+        <g filter="url(#cf-left-eye-rim)" fill="none" stroke="#190c0a" stroke-width="6.7" stroke-linecap="round" opacity=".86">
+          <path d="M 455.77 577.13 C 455.51 575.34 453.49 574.77 452.05 574.46 C 442.29 571.35 421.67 572.74 410.93 573.04 C 392.5 573.57 370.79 575.29 352.99 579.58 C 348.98 580.54 331.66 586.25 329.36 588.85 C 327.82 589.81 327.55 590.52 327.96 592.32"/>
+          <path d="M 332.75 616.36 C 334.11 617.76 362.82 608.02 366.97 607.35 C 381.04 605.09 393.68 602.18 408.59 600.74 C 412.57 600.35 452.53 595.72 453.1 595.45"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="cf-right-eye">
+    <title>画面右闭眼：酒红色带</title>
+    <path d="M 766.43 674.69 C 768.88 674.19 768.84 670.26 770.06 668.55 C 771.58 666.48 773.57 667.08 775.4 665.22 C 775.87 664.82 786.08 652.33 786.09 652.32 C 787.09 650.66 785.66 649.23 784.32 648.36 C 779.83 645.08 775.46 645.85 771.89 643.3 C 766.19 639.89 759.43 636.47 753.08 633.85 C 739.05 628.06 723.74 622.91 709.18 618.44 C 696.11 614.44 684 612.5 671.01 609.3 C 667.27 608.38 648.84 605.07 646.11 607.22 C 645.33 607.5 644.74 608.03 645.25 608.89 C 646.61 611.95 647.16 610.86 647.09 615.03 C 647.07 616.51 647.07 619.18 645.82 620.08 C 644.07 621.24 644.19 621.27 643.32 623.21 C 642.6 624.85 643.3 625.5 644.57 626.42 C 648.79 630.63 668.26 632.38 674.89 635.55 C 680.32 638.15 697.08 644.3 702.43 645.24 C 707.62 646.14 728.17 655.11 733.23 657.98 C 740.51 662.11 750.26 665.83 756.72 670.13 C 758.69 671.59 763.99 675.26 766.43 674.69 Z" fill="#894141" stroke="#894141" stroke-width="1.7" stroke-linejoin="round" opacity="0.29" filter="url(#cf-right-eye-bleed)"/>
+    <g filter="url(#cf-right-eye-soft)">
+      <g clip-path="url(#cf-right-eye-silhouette)">
+        <rect x="634" y="601" width="160" height="79" fill="url(#cf-right-eye-ink)"/>
+        <g filter="url(#cf-right-eye-rim)" fill="none" stroke="#1c0d0b" stroke-width="6.7" stroke-linecap="round" opacity=".86">
+          <path d="M 786.09 652.32 C 787.09 650.66 785.66 649.23 784.32 648.36 C 779.83 645.08 775.46 645.85 771.89 643.3 C 766.19 639.89 759.43 636.47 753.08 633.85 C 739.05 628.06 723.74 622.91 709.18 618.44 C 696.11 614.44 684 612.5 671.01 609.3 C 667.27 608.38 648.84 605.07 646.11 607.22 C 645.33 607.5 644.74 608.03 645.25 608.89"/>
+          <path d="M 643.32 623.21 C 642.6 624.85 643.3 625.5 644.57 626.42 C 648.79 630.63 668.26 632.38 674.89 635.55 C 680.32 638.15 697.08 644.3 702.43 645.24 C 707.62 646.14 728.17 655.11 733.23 657.98 C 740.51 662.11 750.26 665.83 756.72 670.13 C 758.69 671.59 763.99 675.26 766.43 674.69"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="cf-left-brow">
+    <title>画面左：淡褐眉褶</title>
+    <path d="M 452.57 561.38 C 453.56 558.32 442.52 556.94 440.56 556.5 C 435.73 555.4 427.03 554.79 422.15 555.59 C 421.1 555.72 416.49 557.21 416.78 558.56 C 417.13 560.3 430.05 560.25 431.98 560.33 C 437.59 560.57 443.55 562.36 448.84 562.36 C 449.76 562.44 452.17 562.47 452.57 561.38 Z" fill="#c2b5a1" stroke="#c2b5a1" stroke-width="2.85" stroke-linejoin="round" opacity="0.33" filter="url(#cf-left-brow-bleed)"/>
+    <path d="M 452.57 561.38 C 453.56 558.32 442.52 556.94 440.56 556.5 C 435.73 555.4 427.03 554.79 422.15 555.59 C 421.1 555.72 416.49 557.21 416.78 558.56 C 417.13 560.3 430.05 560.25 431.98 560.33 C 437.59 560.57 443.55 562.36 448.84 562.36 C 449.76 562.44 452.17 562.47 452.57 561.38 Z" fill="url(#cf-left-brow-ink)" filter="url(#cf-left-brow-soft)"/>
+  </g>
+  <g id="cf-right-brow">
+    <title>画面右：淡褐眉褶</title>
+    <path d="M 692.51 600.34 C 693.6 597.68 678.1 594.82 675.9 594.31 C 670.94 593.13 662.23 590.56 657.25 591.15 C 656.13 591.17 653.75 591.71 653.89 593.22 C 654.03 595.4 660.34 596.15 662.02 596.44 C 667.79 597.48 673.07 597.26 678.74 599.2 C 682.57 600.48 684.24 601.17 688.44 601.14 C 689.23 601.14 692.13 601.09 692.51 600.34 Z" fill="#c4b6a9" stroke="#c4b6a9" stroke-width="2.25" stroke-linejoin="round" opacity="0.28" filter="url(#cf-right-brow-bleed)"/>
+    <path d="M 692.51 600.34 C 693.6 597.68 678.1 594.82 675.9 594.31 C 670.94 593.13 662.23 590.56 657.25 591.15 C 656.13 591.17 653.75 591.71 653.89 593.22 C 654.03 595.4 660.34 596.15 662.02 596.44 C 667.79 597.48 673.07 597.26 678.74 599.2 C 682.57 600.48 684.24 601.17 688.44 601.14 C 689.23 601.14 692.13 601.09 692.51 600.34 Z" fill="url(#cf-right-brow-ink)" filter="url(#cf-right-brow-soft)"/>
+  </g>
+  <g id="cf-nose">
+    <title>极小鼻尖</title>
+    <path d="M 525.09 623.84 C 525.16 623 524.95 621.42 523.97 621.18 C 522.98 620.93 522.24 622.05 521.9 622.82 C 521.63 623.44 521.53 624.04 521.86 624.67 C 522.22 625.35 522.85 625.7 523.62 625.69 C 524.75 625.68 525.02 624.83 525.09 623.84 Z" fill="#b1b0a4" stroke="#b1b0a4" stroke-width="0.85" stroke-linejoin="round" opacity="0.18" filter="url(#cf-nose-bleed)"/>
+    <path d="M 525.09 623.84 C 525.16 623 524.95 621.42 523.97 621.18 C 522.98 620.93 522.24 622.05 521.9 622.82 C 521.63 623.44 521.53 624.04 521.86 624.67 C 522.22 625.35 522.85 625.7 523.62 625.69 C 524.75 625.68 525.02 624.83 525.09 623.84 Z" fill="url(#cf-nose-ink)" filter="url(#cf-nose-soft)"/>
+  </g>
+  <g id="cf-mouth">
+    <title>浅栗色的短嘴线</title>
+    <path d="M 563.36 674.61 C 564.19 673.22 562.6 672.29 561.39 672.19 C 560.29 672.09 555.11 674.46 552.69 674.74 C 550.32 675.01 546.26 674.99 544.01 674.24 C 539.29 672.65 535.87 667.95 531.11 667.13 C 525.97 666.2 521.64 670.12 518.16 669.68 C 514.99 669.31 506.15 663.87 505.09 663.88 C 503.94 663.67 503.06 664.47 503.07 665.62 C 503.06 667.09 508.9 671.5 510.32 672.22 C 513.46 673.74 515.3 674.48 518.88 674.36 C 523.24 674.18 526.93 671.52 530.38 671.5 C 533.75 671.41 541.17 676.27 544.76 677.56 C 546.68 678.29 552.77 678.46 554.94 678.29 C 557.41 678.1 562.21 677.27 563.36 674.61 Z" fill="#bb9490" stroke="#bb9490" stroke-width="1.2" stroke-linejoin="round" opacity="0.25" filter="url(#cf-mouth-bleed)"/>
+    <path d="M 563.36 674.61 C 564.19 673.22 562.6 672.29 561.39 672.19 C 560.29 672.09 555.11 674.46 552.69 674.74 C 550.32 675.01 546.26 674.99 544.01 674.24 C 539.29 672.65 535.87 667.95 531.11 667.13 C 525.97 666.2 521.64 670.12 518.16 669.68 C 514.99 669.31 506.15 663.87 505.09 663.88 C 503.94 663.67 503.06 664.47 503.07 665.62 C 503.06 667.09 508.9 671.5 510.32 672.22 C 513.46 673.74 515.3 674.48 518.88 674.36 C 523.24 674.18 526.93 671.52 530.38 671.5 C 533.75 671.41 541.17 676.27 544.76 677.56 C 546.68 678.29 552.77 678.46 554.94 678.29 C 557.41 678.1 562.21 677.27 563.36 674.61 Z" fill="url(#cf-mouth-ink)" filter="url(#cf-mouth-soft)"/>
+  </g>
+  <g id="cf-left-glint">
+    <title>画面左：倾斜的四边形光片</title>
+    <path d="M 378.05 587.94 Q 378.48 587.13 380.72 586.54 C 385.04 585.48 392.00 584.08 397.10 584.07 Q 398.73 584.04 398.52 586.19 L 397.83 590.13 Q 397.62 591.02 395.50 591.56 L 380.49 594.21 Q 378.24 594.51 377.77 592.67 L 377.42 590.57 Q 377.27 589.43 378.05 587.94 Z" fill="url(#cf-left-glint-ink)" filter="url(#cf-left-glint-soft)"/>
+  </g>
+  <g id="cf-right-glint">
+    <title>画面右：倾斜的四边形光片</title>
+    <path d="M 702.33 627.73 Q 703.12 626.65 705.09 627.44 C 712.40 629.60 719.01 632.13 725.92 634.47 Q 727.59 634.94 727.61 636.40 L 727.49 639.66 Q 727.60 641.85 725.46 641.03 L 705.43 633.59 Q 702.78 632.59 702.23 631.28 L 701.72 629.78 Q 701.38 628.66 702.33 627.73 Z" fill="url(#cf-right-glint-ink)" filter="url(#cf-right-glint-soft)"/>
+  </g>
+</svg>

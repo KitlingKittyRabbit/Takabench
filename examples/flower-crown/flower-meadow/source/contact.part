@@ -1,0 +1,8 @@
+<g id="ground-at-her-feet" stroke-linecap="round" stroke-linejoin="round">
+ <!-- Low grasses crossing the soles connect both shoes to the plane of the meadow. -->
+ <g fill="#7f9c7c"><path d="M435 1112 Q428 1100 418 1095 Q430 1109 433 1113Z M441 1112 Q438 1098 445 1087 Q440 1105 443 1113Z M446 1113 Q451 1104 461 1101 Q453 1107 451 1114Z"/><path d="M608 1134 Q611 1125 604 1119 Q607 1126 606 1134Z M613 1133 Q615 1118 627 1113 Q617 1124 617 1133Z M619 1134 Q626 1126 636 1125 Q627 1129 623 1134Z"/></g>
+ <g fill="#a3b784"><path d="M438 1114 Q436 1103 432 1099 Q439 1101 441 1114Z M445 1114 Q448 1104 454 1098 Q449 1108 449 1114Z M612 1135 Q612 1123 618 1118 Q617 1126 616 1134Z"/><path d="M541 1105 Q535 1099 526 1098 Q537 1098 544 1104Z M544 1104 Q543 1097 548 1092 Q547 1099 547 1104Z"/></g>
+ <path d="M431.3 1113 C430 1106 427 1100 425.6 1096 M432 1112 Q429 1104 420 1105 M619 1132 Q630 1121 638 1120" fill="none" stroke="#7d9878" stroke-width="1.12"/>
+ <g transform="translate(425 1096) rotate(-22)"><g fill="#faf2d6" stroke="#b9b89d" stroke-width=".55"><ellipse cx="0" cy="-2.6" rx="1.45" ry="2.7"/><ellipse cx="-2.5" cy="-.8" rx="2.85" ry="1.4" transform="rotate(24 -2.5 -.8)"/><ellipse cx="2.3" cy="-.6" rx="2.9" ry="1.45" transform="rotate(-22 2.3 -.6)"/><ellipse cx=".8" cy="1.8" rx="1.7" ry="1.5"/></g><ellipse rx="1.55" ry="1.05" fill="#d9ad60"/></g>
+ <path d="M635 1120 Q638 1114 643 1116 Q645 1118 642 1122Z" fill="#ead4d5" stroke="#a1a68d" stroke-width=".8"/>
+</g>

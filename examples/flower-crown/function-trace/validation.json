@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "polynomial_count": 1303,
+  "circle_count": 6,
+  "max_interpolation_node_error_math_units": 0.0,
+  "max_shifted_polynomial_equivalence_error_math_units": 2.4868995751603507e-14,
+  "max_adjacent_auto_piece_endpoint_gap_px": 0.0,
+  "max_smoothed_sample_residual_px": 0.698627629868156,
+  "svg_contains_no_raster": true,
+  "scope": "Numerical consistency and local sampled fit checks only; not original-image similarity or a continuous error bound."
+}
